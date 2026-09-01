@@ -1,11 +1,28 @@
 name: RockPaperScissors
-version: '1.3'
-main: pl.pavetti.rockpaperscissors.Main
-authors: [ 'Rigoletto' ]
+version: '${project.version}'
+main: gg.projects.rockpaperscissors.Main
+authors: [ 'rudde' ]
+contributors: [ 'Rigoletto' ]
 description: Rock Paper Scissors game
-api-version: '1.16'
-softdepend: ['Vault']
+website: https://github.com/projects-gg/RockPaperScissorsMcPlugin
+api-version: '26.2'
+softdepend: [ 'Vault' ]
 commands:
   rps:
+    description: Play rock paper scissors
+    usage: /rps <game|accept|toggle>
   rpsreload:
+    description: Reload RockPaperScissors configuration
+    usage: /rpsreload
     permission: rps.admin.reload
+permissions:
+  rps.player.invite:
+    default: true
+  rps.player.accept:
+    default: true
+  rps.player.toggle:
+    default: true
+  rps.noinclude:
+    default: false
+  rps.admin.reload:
+    default: op

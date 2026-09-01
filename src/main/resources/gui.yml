@@ -1,9 +1,7 @@
 gui:
   game:
-    # Warning! MineDown format for items name and titles
-    # is only available if your server has paper engine or other based on it. (not for spigot)
-    # All names of materials witch you can use for section 'material' you will find here
-    # https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Material.html
+    # Names and titles use legacy ampersand color codes.
+    # Material names: https://jd.papermc.io/paper/26.2/org/bukkit/Material.html
     title: "&8Rock Paper Scissors"
     rock:
       material: COBBLESTONE

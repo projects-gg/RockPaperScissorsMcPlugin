@@ -5,32 +5,41 @@
 
 
 ## What is Rock Paper Scissors?
-Simple game that everybody knows brought into the Minecraft. Thanks to the competition between players, the gameplay will never be boring. Players can test their skills in predicting their opponent's moves and compete for server currency, which adds excitement to each duel.
+
+RockPaperScissors is a Paper plugin that lets players challenge each other to currency-backed rock-paper-scissors duels.
+
+## Requirements
+
+- Paper 26.2 build 121 or newer
+- Java 25
+- Vault 1.7.x and a Vault-compatible economy plugin
+
+This release targets Paper 26.2 directly and does not support Spigot.
 
 ## Features
-- Bets -> The ability to play for currency available on the server.
-- Simple and intuitive operation -> A user-friendly interface that is easy to learn and use.
-- PvP gameplay -> Players can challenge each other to a rock-paper-scissors duel.
-- Invitation system -> Flexible system with expiration time.
+
+- Currency bets through Vault
+- Inventory-based game and player-selection menus
+- Expiring player invitations
+- Configurable messages, limits and GUI items
 
 ## Commands
-- /rps game <player> <bet> - sends request to play rock-paper-scissors
-- /rps accept <player> - accepts game request
-- /rps toggle - toggle the ability to send invitations to you (after restarting the server, disable it for everyone)
-- /rpsreload - reloads config (rps.admin permission required)
 
-## Dependences
-- Vault
-- 1.20 - 1.21 spigot version
+- `/rps game <bet> [player]` - open the player menu or send a game invitation
+- `/rps accept <player>` - accept a game invitation
+- `/rps toggle` - toggle incoming invitations
+- `/rpsreload` - reload configuration (`rps.admin.reload`)
 
-## RoadMap
-- [x] request system rework
-- [x] available rgb colours
-- [ ] live game timer
-- [ ] games logs in database
-  - [ ] PlaceholderAPI
-- [ ] request gui
+## Build
 
+```shell
+mvn clean package
+```
 
-> ## Want to ask something or report bug?
-> ## [Join discord](https://discord.com/invite/NfcnukNMmW)
+The distributable JAR is written to `target/RockPaperScissors-1.4.0.jar`.
+
+## Support
+
+[Open an issue](https://github.com/projects-gg/RockPaperScissorsMcPlugin/issues) or [join Discord](https://discord.com/invite/NfcnukNMmW).
+
+Maintained by **rudde**. Originally created by **Rigoletto**.
